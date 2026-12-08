@@ -2,3 +2,4 @@
 
 ## Sarcini în lucru în săptămâna curentă:
 * Prezentarea proiectului
+* Actualizarea documentației
