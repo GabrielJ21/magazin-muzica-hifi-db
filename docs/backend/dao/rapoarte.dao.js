@@ -118,12 +118,12 @@ export const rapoarteDao = {
           ('Melodic Death Metal', 'Death Metal')
       ),
       inchidere_tranzitiva(gen_concret, supergen) AS (
-        SELECT DISTINCT gen_muzical, gen_muzical
+        SELECT DISTINCT gen_muzical::TEXT, gen_muzical::TEXT
         FROM album
 
         UNION
 
-        SELECT it.gen_concret, o.parinte
+        SELECT it.gen_concret, o.parinte::TEXT
         FROM inchidere_tranzitiva it
         JOIN ontologie_is_a o ON it.supergen = o.subgen
       )
